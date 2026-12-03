@@ -20,7 +20,7 @@ We choose:
 1. **Sequence:** $a_n = \frac{4n^2 - 3n + 1}{2n^2 + 5n - 7}$ as $n \to \infty$ (from Exercise 1).
 2. **Function:** $f(x) = \frac{x^2 - 4x + 3}{x - 3}$ as $x \to 3$ (from Exercise 7).
 
-We will construct empirical numerical tables, describe qualitative sketches for both objects, compare the observations with the analytical limit $L = 2$, and discuss the epistemological limitations of numerical observation.
+We will construct empirical numerical tables, present sketches for both objects, compare the observations with the analytical limit $L = 2$, and discuss the epistemological limitations of numerical observation.
 
 2. **Intermediate Calculations & Empirical Observations:**
 
@@ -37,8 +37,9 @@ Compute terms for increasing values of $n \ge 2$ (at $n=1$, the denominator is $
 | $1000$ | $4(10^6) - 3000 + 1 = 3997001$ | $2(10^6) + 5000 - 7 = 2004993$ | $\frac{3997001}{2004993}$ | $1.993524$ |
 | $10000$ | $399970001$ | $200049993$ | $\frac{399970001}{200049993}$ | $1.999350$ |
 
-- **Observation for Sequence:** The sequence values increase steadily: $1.0 \to 1.26 \to 1.53 \to 1.88 \to 1.94 \to 1.994 \to 1.9994$. The terms visibly accumulate towards $2$.
-- **Sketch Description for Sequence:** In the $(n, y)$-plane, plot discrete points $(2, 1)$, $(5, 1.26)$, $(10, 1.53)$, etc. Draw a horizontal dashed line at $y = 2$. The points form a concave-down discrete trajectory rising monotonically and leveling off asymptotically against the horizontal asymptote $y = 2$ from below.
+- **Observation for Sequence:** The sequence values increase steadily: $1.0 \to 1.26 \to 1.53 \to 1.88 \to 1.94 \to 1.994 \to 1.9994$. The discrete points form a concave-down trajectory rising monotonically toward the horizontal limit $y = 2$ from below.
+
+![Discrete plot of sequence a_n approaching 2](images/problem_15_sequence.png)
 
 ---
 
@@ -55,8 +56,9 @@ Compute values of $f(x) = \frac{x^2 - 4x + 3}{x - 3} = x - 1$ for arguments appr
 | Right ($x \to 3^+$) | $3.01$ | $0.0201$ | $0.01$ | $2.0100$ |
 | Right ($x \to 3^+$) | $3.1$ | $0.21$ | $0.1$ | $2.1000$ |
 
-- **Observation for Function:** As $x$ approaches $3$ from the left, $f(x)$ rises through $1.9, 1.99, 1.999$. As $x$ approaches $3$ from the right, $f(x)$ descends through $2.1, 2.01, 2.001$. Both one-sided branches converge smoothly towards the target value $2$, despite the function being undefined at $x = 3$.
-- **Sketch Description for Function:** Draw Cartesian coordinate axes. The graph is the straight line $y = x - 1$ with slope $1$ and $y$-intercept $(0, -1)$. At the point $(3, 2)$, draw a distinct open hollow circle $\circ$ to signify the removable point discontinuity (hole).
+- **Observation for Function:** As $x$ approaches $3$ from the left, $f(x)$ rises through $1.9, 1.99, 1.999$. As $x$ approaches $3$ from the right, $f(x)$ descends through $2.1, 2.01, 2.001$. Both one-sided branches along the line $y = x - 1$ converge toward the target height $2$, with a removable point discontinuity (open hole) at $(3, 2)$ where $f(3)$ is undefined.
+
+![Graph of function f(x) = (x^2 - 4x + 3)/(x - 3) with removable discontinuity at (3, 2)](images/problem_15_function.png)
 
 ---
 

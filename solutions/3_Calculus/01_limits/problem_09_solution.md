@@ -111,11 +111,12 @@ x = 2
 $$
 
 is a **vertical asymptote** of the function $f(x)$.
-- **Graph Sketch Description:**
-1. The graph of $f(x) = \frac{1}{x - 2}$ is a standard rectangular hyperbola $y = \frac{1}{x}$ shifted horizontally to the right by $2$ units.
-2. Draw the vertical dashed line $x = 2$ as the vertical asymptote and the horizontal axis $y = 0$ as the horizontal asymptote (since $\lim_{x\to\pm\infty} \frac{1}{x-2} = 0$).
-3. **Right Branch ($x > 2$):** Located in the upper half-plane. As $x$ moves leftward towards $2$, the curve ascends steeply along $x = 2$ towards $+\infty$. For large $x$, it approaches the $x$-axis from above, passing through $(3, 1)$.
-4. **Left Branch ($x < 2$):** Located in the lower half-plane. As $x$ moves rightward towards $2$, the curve plunges steeply along $x = 2$ towards $-\infty$. For large negative $x$, it approaches the $x$-axis from below, passing through $(1, -1)$ and having $y$-intercept $(0, -0.5)$.
+- **Sketch of the Graph:**
+The graph of $f(x) = \frac{1}{x - 2}$ is a rectangular hyperbola $y = \frac{1}{x}$ shifted horizontally to the right by $2$ units, with vertical asymptote $x = 2$ and horizontal asymptote $y = 0$:
+- **Right Branch ($x > 2$):** Lies in the upper half-plane, rising towards $+\infty$ as $x \to 2^+$ and approaching $y = 0$ from above as $x \to +\infty$ (passing through $(3, 1)$).
+- **Left Branch ($x < 2$):** Lies in the lower half-plane, plunging towards $-\infty$ as $x \to 2^-$ and approaching $y = 0$ from below as $x \to -\infty$ (passing through $(1, -1)$ and $(0, -0.5)$).
+
+![Graph of f(x) = 1/(x - 2) with vertical asymptote x = 2](images/problem_09_asymptote.png)
 
 ## Final Answer
 
