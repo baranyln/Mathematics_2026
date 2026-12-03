@@ -34,7 +34,7 @@ $$
 \frac{x^2}{25} + \frac{y^2}{9} = 1
 $$
 
-We will identify the parameters $a^2$ and $b^2$, compute the semiaxis lengths $a$ and $b$, determine all axis intercepts by setting $y = 0$ and $x = 0$, provide a qualitative description for sketching the curve, and explain the relation between the denominators and the geometric elongation.
+We will identify the parameters $a^2$ and $b^2$, compute the semiaxis lengths $a$ and $b$, determine all axis intercepts by setting $y = 0$ and $x = 0$, sketch the curve, and explain the relation between the denominators and the geometric elongation.
 
 2. **Intermediate Calculations:**
 - **Step 1: Determine the semiaxis lengths:**
@@ -79,11 +79,10 @@ $$
 
 The $y$-intercepts are $(0, -3)$ and $(0, 3)$.
 
-- **Step 3: Description for Sketching:**
-The ellipse is centered at the origin $(0,0)$.
-- Plot the horizontal vertices along the $x$-axis at $(-5, 0)$ and $(5, 0)$. The full width along the $x$-axis is $2a = 10$.
-- Plot the vertical co-vertices along the $y$-axis at $(0, -3)$ and $(0, 3)$. The full height along the $y$-axis is $2b = 6$.
-- Enclose the curve within the bounding bounding box $[-5, 5] \times [-3, 3]$ by drawing a smooth, symmetric oval that is tangent to the box at the four intercept points.
+- **Step 3: Sketch of the Ellipse:**
+The ellipse is centered at $(0,0)$, bounded horizontally between $x = -5$ and $x = 5$ (major axis of length $2a = 10$) and vertically between $y = -3$ and $y = 3$ (minor axis of length $2b = 6$), passing through the four intercepts $(-5, 0)$, $(5, 0)$, $(0, -3)$, and $(0, 3)$.
+
+![Ellipse x^2/25 + y^2/9 = 1 showing intercepts and major axis](images/problem_03_ellipse.png)
 
 3. **Evaluation & Explanation of Stretch Direction:**
 - **Along which axis is the ellipse more stretched:**

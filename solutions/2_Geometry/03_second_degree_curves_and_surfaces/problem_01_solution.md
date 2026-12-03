@@ -32,7 +32,7 @@ Following the repository guidelines in `hints.md`:
 
 ## Detailed Step-by-Step Solution
 1. **Setup & Method Selection:**
-We analyze four canonical second-degree equations in the Cartesian plane $\mathbb{R}^2$. For each curve, we identify its algebraic signature (the signs and powers of $x$ and $y$), determine its geometric type, extract its fundamental parameters (center, vertex, axes, radii, or asymptotes), and provide qualitative sketch descriptions.
+We analyze four canonical second-degree equations in the Cartesian plane $\mathbb{R}^2$. For each curve, we identify its algebraic signature (the signs and powers of $x$ and $y$), determine its geometric type, extract its fundamental parameters (center, vertex, axes, radii, or asymptotes), and present its sketch.
 
 2. **Intermediate Calculations & Analysis for Each Curve:**
 
@@ -43,8 +43,10 @@ Both variables $x$ and $y$ are squared, have identical positive coefficients ($1
   - Center: $C = (0, 0)$
   - Radius: $R = \sqrt{9} = 3$
   - Intercepts with axes: $(\pm 3, 0)$ on the $x$-axis and $(0, \pm 3)$ on the $y$-axis.
-- **Sketch Description:**
+- **Sketch:**
 A symmetric circle centered at the origin $(0,0)$ passing through $(3,0)$, $(0,3)$, $(-3,0)$, and $(0,-3)$.
+
+![Circle x^2 + y^2 = 9](images/problem_01_circle.png)
 
 ---
 
@@ -58,8 +60,10 @@ Both variables $x$ and $y$ appear as squared terms with positive signs, but thei
   - Major axis: Since $a = 4 > b = 3$, the major axis lies along the $x$-axis (horizontal stretch).
   - $x$-intercepts (vertices): $(\pm 4, 0)$
   - $y$-intercepts (co-vertices): $(0, \pm 3)$
-- **Sketch Description:**
+- **Sketch:**
 An elongated oval centered at $(0,0)$ wider horizontally than vertically, spanning from $x = -4$ to $x = 4$ and from $y = -3$ to $y = 3$.
+
+![Ellipse x^2/16 + y^2/9 = 1](images/problem_01_ellipse.png)
 
 ---
 
@@ -72,8 +76,10 @@ The variable $y$ is squared, whereas $x$ appears to the first power (linear). Th
   - Opening direction: Opens to the right (towards $+x$).
   - Parameter $p$: $2p = 8 \implies p = 4$. Focus is at $(p/2, 0) = (2, 0)$ and directrix is $x = -2$.
   - Points for scale: For $x = 2$, $y^2 = 16 \implies y = \pm 4$, yielding points $(2, 4)$ and $(2, -4)$.
-- **Sketch Description:**
-A smooth U-shaped curve opening to the right with its tip at the origin $(0,0)$, symmetric across the horizontal $x$-axis.
+- **Sketch:**
+A smooth U-shaped curve opening to the right with its vertex at the origin $(0,0)$, symmetric across the horizontal $x$-axis.
+
+![Parabola y^2 = 8x](images/problem_01_parabola.png)
 
 ---
 
@@ -92,8 +98,10 @@ $$
 \frac{x^2}{9} - \frac{y^2}{4} = 0 \implies \frac{y^2}{4} = \frac{x^2}{9} \implies y = \pm \frac{2}{3} x
 $$
 
-- **Sketch Description:**
+- **Sketch:**
 Two separate symmetric branches opening horizontally to the left ($x \le -3$) and right ($x \ge 3$), with vertices at $(-3,0)$ and $(3,0)$, approaching the diagonal asymptotic guide lines $y = \frac{2}{3}x$ and $y = -\frac{2}{3}x$.
+
+![Hyperbola x^2/9 - y^2/4 = 1](images/problem_01_hyperbola.png)
 
 3. **Evaluation:**
 - **Algebraic Dictionary of Recognition:**

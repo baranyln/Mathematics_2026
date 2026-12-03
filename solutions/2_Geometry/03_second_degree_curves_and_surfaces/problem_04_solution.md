@@ -32,7 +32,7 @@ $$
 y^2 = 12x
 $$
 
-We will compare this equation with the canonical model $y^2 = 2px$ to identify the vertex $V$, find the axis of symmetry, determine the opening direction, compute the corresponding $y$-values when $x = 3$, and provide instructions for sketching the curve.
+We will compare this equation with the canonical model $y^2 = 2px$ to identify the vertex $V$, find the axis of symmetry, determine the opening direction, compute the corresponding $y$-values when $x = 3$, and sketch the curve.
 
 2. **Intermediate Calculations:**
 - **Step 1: Identify vertex, axis of symmetry, and opening direction:**
@@ -85,12 +85,10 @@ $$
 
 Note that the focal parameter is $2p = 12 \implies p = 6$. The focal length is $p/2 = 3$. Therefore, $x = 3$ is precisely the line through the focus, and the distance between $P_1(3,6)$ and $P_2(3,-6)$ is $6 - (-6) = 12 = 2p$, which is the length of the focal chord (latus rectum).
 
-- **Step 3: Description for Sketching:**
-1. Draw the Cartesian axes and mark the vertex at the origin $V(0, 0)$.
-2. Draw the symmetry axis $y = 0$ along the $x$-axis.
-3. Plot the point $P_1(3, 6)$ in the first quadrant and $P_2(3, -6)$ in the fourth quadrant.
-4. Additional guide point: For $x = 0.75 = \frac{3}{4}$, $y^2 = 12\left(\frac{3}{4}\right) = 9 \implies y = \pm 3$, giving $(0.75, 3)$ and $(0.75, -3)$.
-5. Sketch a smooth, convex curve starting from the vertex $(0,0)$, curving rightward and passing through $(3, 6)$ in the upper half and $(3, -6)$ in the lower half, widening progressively as $x \to \infty$.
+- **Step 3: Sketch of the Parabola:**
+The parabola has its vertex at the origin $V(0, 0)$, is symmetric about the horizontal axis $y = 0$, opens rightward ($x \ge 0$), and passes through $(0.75, \pm 3)$ as well as $P_1(3, 6)$ and $P_2(3, -6)$.
+
+![Parabola y^2 = 12x with vertex, symmetry axis, and points (3,6) and (3,-6)](images/problem_04_parabola.png)
 
 3. **Evaluation:**
 - The algebraic form $y^2 = 12x$ exhibits standard horizontal orientation.

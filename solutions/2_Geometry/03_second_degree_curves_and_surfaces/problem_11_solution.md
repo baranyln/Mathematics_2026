@@ -32,7 +32,7 @@ We compare two quadric surfaces with rotational symmetry around the $z$-axis:
 - Surface 1: $x^2 + y^2 - z^2 = 1 \iff x^2 + y^2 = 1 + z^2$
 - Surface 2: $x^2 + y^2 - z^2 = -1 \iff x^2 + y^2 = z^2 - 1$
 
-For each surface, we analyze the existence and radii of horizontal circular cross-sections for multiple test heights $z = c \in \{0, \pm 1, \pm 2, \pm 3\}$, explain the qualitative topological differences, and provide sketch instructions.
+For each surface, we analyze the existence and radii of horizontal circular cross-sections for multiple test heights $z = c \in \{0, \pm 1, \pm 2, \pm 3\}$, explain the qualitative topological differences, and present 3D sketches of both surfaces.
 
 2. **Intermediate Calculations:**
 
@@ -85,9 +85,14 @@ A real solution exists if and only if $c^2 - 1 \ge 0 \iff |c| \ge 1$:
 2. **Central Region:**
    - Surface 1 passes directly through the $xy$-plane ($z = 0$), enclosing an open central throat.
    - Surface 2 has a complete "gap" of height $2$ spanning the horizontal slice band $-1 < z < 1$, where no points on the surface exist.
-- **Sketch Descriptions:**
-  - *One-sheeted hyperboloid:* Draw vertical coordinate axes; sketch the central circular waist $x^2 + y^2 = 1$ at $z = 0$; draw smooth outward-curving hyperbolic sides flaring upward and downward.
-  - *Two-sheeted hyperboloid:* Draw vertical coordinate axes; leave the band between $z = -1$ and $z = 1$ empty; plot vertex $(0, 0, 1)$ and draw an upward-opening cup; plot vertex $(0, 0, -1)$ and draw a symmetric downward-opening cup.
+- **3D Sketches:**
+  - *One-sheeted hyperboloid:* A connected hourglass surface with its minimal waist circle $x^2 + y^2 = 1$ ($r = 1$) highlighted at $z = 0$, flaring outward symmetrically as $|z|$ increases.
+
+![Hyperboloid of one sheet x^2 + y^2 - z^2 = 1](images/problem_11_one_sheet.png)
+
+  - *Two-sheeted hyperboloid:* Two disconnected cup-like sheets opening upward from $(0, 0, 1)$ and downward from $(0, 0, -1)$, separated by an empty gap across $-1 < z < 1$ around $z = 0$.
+
+![Hyperboloid of two sheets x^2 + y^2 - z^2 = -1](images/problem_11_two_sheets.png)
 
 ## Final Answer
 

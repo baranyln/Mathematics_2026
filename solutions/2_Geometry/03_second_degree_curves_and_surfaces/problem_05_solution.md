@@ -36,7 +36,7 @@ $$
 \frac{x^2}{16} - \frac{y^2}{9} = 1
 $$
 
-We will determine the parameters $a$ and $b$, calculate the $x$-intercepts, derive the linear equations of the asymptotes, provide detailed sketching instructions, and prove mathematically why the asymptotes govern the curve's geometry as $|x| \to \infty$.
+We will determine the parameters $a$ and $b$, calculate the $x$-intercepts, derive the linear equations of the asymptotes, sketch the curve, and prove mathematically why the asymptotes govern the curve's geometry as $|x| \to \infty$.
 
 2. **Intermediate Calculations:**
 - **Step 1: Determine the semi-axis lengths:**
@@ -89,12 +89,10 @@ $$
 y = \frac{3}{4} x \quad \mathrm{and} \quad y = -\frac{3}{4} x
 $$
 
-- **Step 4: Description for Sketching:**
-1. Draw the coordinate axes and plot the central reference rectangle centered at $(0,0)$ with horizontal bounds $x \in [-4, 4]$ and vertical bounds $y \in [-3, 3]$.
-2. Draw the two diagonal lines extending through the opposite corners of this rectangle; these are the asymptotes $y = \pm \frac{3}{4} x$.
-3. Mark the two vertices on the $x$-axis at $(-4, 0)$ and $(4, 0)$.
-4. Sketch the right branch starting at vertex $(4, 0)$, curving smoothly outward into quadrants I and IV, approaching closer and closer to the lines $y = \frac{3}{4}x$ and $y = -\frac{3}{4}x$ as $x \to \infty$.
-5. Sketch the left branch symmetrically starting at vertex $(-4, 0)$, curving outward into quadrants II and III towards the same asymptotic lines as $x \to -\infty$.
+- **Step 4: Sketch of the Hyperbola:**
+The hyperbola consists of two symmetric branches with vertices at $V_1(-4, 0)$ and $V_2(4, 0)$ opening horizontally along the $x$-axis and approaching the asymptotes $y = \pm \frac{3}{4} x$ determined by the central rectangle $[-4, 4] \times [-3, 3]$.
+
+![Hyperbola x^2/16 - y^2/9 = 1 with vertices and asymptotes](images/problem_05_hyperbola.png)
 
 3. **Evaluation & Explanation of Asymptotic Behavior:**
 - **Why the asymptotes describe behavior far from the center:**

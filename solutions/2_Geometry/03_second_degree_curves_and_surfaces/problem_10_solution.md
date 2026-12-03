@@ -31,7 +31,7 @@ We analyze two fundamental second-degree surfaces in $\mathbb{R}^3$:
 - Surface 1: $z = x^2 + y^2$
 - Surface 2: $z = x^2 - y^2$
 
-For each surface, we evaluate the vertical cross-sections by setting $x = 0$ and $y = 0$, evaluate horizontal cross-sections by setting $z = c$ (considering cases $c > 0$, $c = 0$, and $c < 0$), provide sketching descriptions, and compare their geometric natures.
+For each surface, we evaluate the vertical cross-sections by setting $x = 0$ and $y = 0$, evaluate horizontal cross-sections by setting $z = c$ (considering cases $c > 0$, $c = 0$, and $c < 0$), present qualitative 3D sketches, and compare their geometric natures.
 
 2. **Intermediate Calculations & Cross-Section Analysis:**
 
@@ -62,8 +62,10 @@ $$
   1. **Case $c > 0$:** $x^2 + y^2 = (\sqrt{c})^2$ is a **circle** of radius $r = \sqrt{c}$ centered on the $z$-axis at $(0, 0, c)$. The radius expands monotonically as height $c$ increases.
   2. **Case $c = 0$:** $x^2 + y^2 = 0 \implies (x, y) = (0, 0)$, which is the single point $(0, 0, 0)$ (the lowest vertex of the bowl).
   3. **Case $c < 0$:** $x^2 + y^2 = c < 0$ has no real solutions (empty set). The surface lies entirely in the upper half-space $z \ge 0$.
-- **Qualitative Sketch Description:**
+- **Qualitative 3D Sketch:**
 A smooth, rotational bowl-shaped surface with its lowest vertex at the origin $(0, 0, 0)$, curving symmetrically upward and outward like a satellite dish.
+
+![Elliptic paraboloid z = x^2 + y^2](images/problem_10_elliptic_paraboloid.png)
 
 ---
 
@@ -94,8 +96,10 @@ $$
   1. **Case $c > 0$:** $x^2 - y^2 = c \implies \frac{x^2}{c} - \frac{y^2}{c} = 1$ is an equilateral **hyperbola** opening along the $x$-direction with vertices at $(\pm\sqrt{c}, 0, c)$ and asymptotes $y = \pm x$.
   2. **Case $c = 0$:** $x^2 - y^2 = 0 \implies (x - y)(x + y) = 0$, which represents **two intersecting straight lines** $y = x$ and $y = -x$ crossing at the origin $(0, 0, 0)$.
   3. **Case $c < 0$:** Set $c = -|c|$: $x^2 - y^2 = -|c| \implies y^2 - x^2 = |c|$, which is an equilateral **hyperbola** opening along the $y$-direction with vertices at $(0, \pm\sqrt{|c|}, c)$ and asymptotes $y = \pm x$.
-- **Qualitative Sketch Description:**
+- **Qualitative 3D Sketch:**
 A horse-saddle or mountain-pass shape centered at the origin $(0, 0, 0)$. Moving along the $x$-axis curves upward like a parabola ($z = x^2$), while moving along the $y$-axis curves downward like an inverted parabola ($z = -y^2$). The origin is a saddle point (minimax point).
+
+![Hyperbolic paraboloid z = x^2 - y^2](images/problem_10_hyperbolic_paraboloid.png)
 
 3. **Evaluation:**
 - The two paraboloids differ fundamentally in the sign between the quadratic terms.
@@ -105,11 +109,22 @@ A horse-saddle or mountain-pass shape centered at the origin $(0, 0, 0)$. Moving
 ## Final Answer
 
 $$
-z = x^2 + y^2 \implies \begin{cases} x = 0: & z = y^2 \quad (\mathrm{upward\ parabola}) \\ y = 0: & z = x^2 \quad (\mathrm{upward\ parabola}) \\ z = c > 0: & x^2 + y^2 = c \quad (\mathrm{circle\ of\ radius\ } \sqrt{c}) \end{cases}
+z = x^2 + y^2 \implies
+\begin{cases}
+x = 0: & z = y^2 \quad (\mathrm{upward\ parabola}), \\
+y = 0: & z = x^2 \quad (\mathrm{upward\ parabola}), \\
+z = c > 0: & x^2 + y^2 = c \quad (\mathrm{circle\ of\ radius\ } \sqrt{c}).
+\end{cases}
 $$
 
 $$
-z = x^2 - y^2 \implies \begin{cases} x = 0: & z = -y^2 \quad (\mathrm{downward\ parabola}) \\ y = 0: & z = x^2 \quad (\mathrm{upward\ parabola}) \\ z = c \neq 0: & x^2 - y^2 = c \quad (\mathrm{hyperbola}) \\ z = 0: & y = \pm x \quad (\mathrm{two\ intersecting\ lines}) \end{cases}
+z = x^2 - y^2 \implies
+\begin{cases}
+x = 0: & z = -y^2 \quad (\mathrm{downward\ parabola}), \\
+y = 0: & z = x^2 \quad (\mathrm{upward\ parabola}), \\
+z = c \neq 0: & x^2 - y^2 = c \quad (\mathrm{hyperbola}), \\
+z = 0: & y = \pm x \quad (\mathrm{two\ intersecting\ lines}).
+\end{cases}
 $$
 
 $z = x^2 + y^2$ is an **elliptic paraboloid** (bowl shape), whereas $z = x^2 - y^2$ is a **hyperbolic paraboloid** (saddle shape).

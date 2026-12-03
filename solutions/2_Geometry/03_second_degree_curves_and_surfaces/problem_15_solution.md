@@ -33,8 +33,8 @@ $$
 ## Detailed Step-by-Step Solution
 1. **Setup & Method Selection:**
 We address the problem in two distinct parts:
-- Part 1: We reduce $4x^2 + 9y^2 - 8x + 36y + 4 = 0$ to canonical form by completing the square, identify the curve, compute its center and semiaxes, find its principal vertices, and provide sketch instructions.
-- Part 2: For $4x^2 + y^2 = z^2$, we strictly avoid naming the surface upfront. We examine horizontal cross-sections $z = c$, the vertical cross-section $x = 0$, and the vertical cross-section $y = 0$, analyze the directional scale factors, and subsequently deduce the true surface identity and sketch description.
+- Part 1: We reduce $4x^2 + 9y^2 - 8x + 36y + 4 = 0$ to canonical form by completing the square, identify the curve, compute its center, semiaxes, and principal vertices, and present its sketch.
+- Part 2: For $4x^2 + y^2 = z^2$, we strictly avoid naming the surface upfront. We examine horizontal cross-sections $z = c$, the vertical cross-section $x = 0$, and the vertical cross-section $y = 0$, analyze the directional scale factors, and subsequently deduce the true surface identity and present its 3D sketch.
 
 2. **Intermediate Calculations:**
 
@@ -110,8 +110,9 @@ $$
 (x_0, y_0 \pm b) = (1, -2 \pm 2) \implies B_1 = (1, 0), \quad B_2 = (1, -4)
 $$
 
-- **Step 5: Sketch Description for Part 1:**
-Plot the center at $(1, -2)$. Construct a horizontal segment of length $2a = 6$ from $x = -2$ to $x = 4$ through $(1, -2)$, and a vertical segment of length $2b = 4$ from $y = -4$ to $y = 0$ through $(1, -2)$. Draw a smooth oval tangent to the bounding rectangle $[-2, 4] \times [-4, 0]$ at the four vertices.
+- **Step 5: Sketch of the Shifted Ellipse:**
+
+![Shifted ellipse (x - 1)^2/9 + (y + 2)^2/4 = 1](images/problem_15_shifted_ellipse.png)
 
 ---
 
@@ -182,11 +183,9 @@ We synthesize the three geometric findings:
 
 Therefore, the surface is an **elliptic cone** (a cone with an elliptical base) having its vertex (apex) at the origin $(0, 0, 0)$ and its axis of symmetry along the $z$-axis.
 
-- **Step 5: Sketch Description for Part 2:**
-Draw the three coordinate axes. Mark the apex at $(0, 0, 0)$.
-At height $z = 2$, draw the horizontal ellipse $\frac{x^2}{1^2} + \frac{y^2}{2^2} = 1$ with semiaxes $1$ along $x$ and $2$ along $y$.
-At height $z = -2$, draw the symmetric horizontal ellipse $\frac{x^2}{1^2} + \frac{y^2}{2^2} = 1$.
-Connect the boundary of each ellipse to the apex $(0, 0, 0)$ with straight generating rays. Notice that the cone is narrower along the $x$-direction (steeper slope $\pm 2$) and wider along the $y$-direction (gentler slope $\pm 1$).
+- **Step 5: Sketch of the Elliptic Cone:**
+
+![Elliptic cone 4x^2 + y^2 = z^2](images/problem_15_elliptic_cone.png)
 
 3. **Evaluation:**
 - Part 1 reduces to a shifted ellipse with center $(1, -2)$ and semiaxes $a = 3, b = 2$.
@@ -203,7 +202,13 @@ $$
 $$
 
 $$
-4x^2 + y^2 = z^2 \implies \begin{cases} z = c: & \frac{x^2}{(|c|/2)^2} + \frac{y^2}{|c|^2} = 1 \quad (\mathrm{ellipses\ with\ } b/a = 2) \\ x = 0: & z = \pm y \quad (\mathrm{straight\ lines,\ slope\ } \pm 1) \\ y = 0: & z = \pm 2x \quad (\mathrm{straight\ lines,\ slope\ } \pm 2) \end{cases}
+4x^2 + y^2 = z^2 \implies
+\begin{cases}
+z = c \neq 0: & \frac{x^2}{(|c|/2)^2} + \frac{y^2}{|c|^2} = 1 \quad (\mathrm{ellipses\ with\ } b/a = 2), \\
+z = 0: & (0, 0, 0) \quad (\mathrm{single\ point\ vertex}), \\
+x = 0: & z = \pm y \quad (\mathrm{straight\ lines,\ slope\ } \pm 1), \\
+y = 0: & z = \pm 2x \quad (\mathrm{straight\ lines,\ slope\ } \pm 2).
+\end{cases}
 $$
 
 The second surface is an **elliptic cone** with vertex at $(0, 0, 0)$ and axis of symmetry along $Oz$.
