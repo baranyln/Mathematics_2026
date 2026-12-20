@@ -78,7 +78,7 @@ $$
 
 Summary table of secant slopes:
 
-| Increment $h$ | $2 + h$ | $f(2 + h)$ | Difference $f(2 + h) - f(2)$ | Difference Quotient $Q(h)$ | Error $|Q(h) - f'(2)|$ |
+| Increment $h$ | $2 + h$ | $f(2 + h)$ | Difference $f(2 + h) - f(2)$ | Difference Quotient $Q(h)$ | Error $\lvert Q(h) - f'(2) \rvert$ |
 |:---|:---|:---|:---|:---|:---|
 | $1$ | $3$ | $1$ | $2$ | $2.00$ | $1.00$ |
 | $0.1$ | $2.1$ | $-0.89$ | $0.11$ | $1.10$ | $0.10$ |
@@ -92,7 +92,25 @@ As $h$ shrinks through $1 \to 0.1 \to 0.01$, the difference quotient values $2.0
 - **Why a Few Computations Do Not Replace a Limit Argument:**
 1. **Finite Sampling vs. Infinite Neighborhood:** Evaluating three discrete positive values ($h = 1, 0.1, 0.01$) leaves infinitely many values of $h$ uninspected between them and arbitrarily close to $0$.
 2. **One-Sided vs. Two-Sided Approach:** Testing only $h > 0$ examines only the right-hand behavior ($h \to 0^+$). As demonstrated by piecewise corner functions (such as Problem 14 with $a \neq 0$), a function could exhibit clean convergence from $h > 0$ while approaching a completely different slope from $h < 0$, causing the two-sided derivative not to exist.
-3. **Hidden Oscillations or Scale Artifacts:** A function with rapid small-scale oscillations (such as $f(x) + 10^{-5}\sin(100\pi(x-2))$) can yield deceptive values at specific decimal increments $10^{-k}$ while failing to have a derivative.
+3. **Small Perturbations Can Hide Nondifferentiability (or Shift the Derivative):** Consider the perturbed function $g(x) = f(x) + 10^{-5}\lvert x - 2 \rvert$. Because $10^{-5}\lvert x - 2 \rvert$ is tiny near $x_0 = 2$ and $g(2) = f(2) = -1$, evaluating the difference quotient at $h = 1, 0.1, 0.01$ yields $2.00001$, $1.10001$, and $1.01001$, which closely resemble the values for $f$. However, $g$ is **not** differentiable at $x = 2$. Using $\lvert h \rvert = h$ for $h > 0$ and $\lvert h \rvert = -h$ for $h < 0$, the one-sided limits of the difference quotient are:
+
+$$
+\begin{aligned}
+\lim_{h \to 0^+} \frac{g(2 + h) - g(2)}{h} &= \lim_{h \to 0^+} \frac{(f(2 + h) - f(2)) + 10^{-5}\lvert h \rvert}{h} \\
+&= \lim_{h \to 0^+} \left(\frac{f(2 + h) - f(2)}{h} + 10^{-5}\right) \\
+&= f'(2) + 10^{-5} = 1 + 10^{-5}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\lim_{h \to 0^-} \frac{g(2 + h) - g(2)}{h} &= \lim_{h \to 0^-} \frac{(f(2 + h) - f(2)) + 10^{-5}\lvert h \rvert}{h} \\
+&= \lim_{h \to 0^-} \left(\frac{f(2 + h) - f(2)}{h} - 10^{-5}\right) \\
+&= f'(2) - 10^{-5} = 1 - 10^{-5}
+\end{aligned}
+$$
+
+Since $1 + 10^{-5} \neq 1 - 10^{-5}$, the two-sided limit $\lim_{h \to 0} \frac{g(2 + h) - g(2)}{h}$ does not exist, so $g$ fails to be differentiable at $x = 2$. (By contrast, a rapid smooth perturbation such as $s(x) = f(x) + 10^{-5}\sin(100\pi(x - 2))$ *is* smooth and differentiable everywhere—its derivative at $x = 2$ is $s'(2) = 1 + 10^{-3}\pi$—even though the sine term vanishes at $h = 1, 0.1, 0.01$ and thus produces deceptive numerical approximations $2, 1.1, 1.01$.)
 4. **Role of the Analytical Limit:** Only an algebraic limit derivation proves the statement for *all* $h \neq 0$ simultaneously:
 
 $$
